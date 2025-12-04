@@ -9,7 +9,7 @@ int main()
 	float total = 0;
 	char promocode, morebooking;
 
-	do
+	do // do-while loop ensures the program runs at least once
 	{
 		total = 0;
 
@@ -132,7 +132,7 @@ int main()
 
 		cout << "Do you want to star a new booking? (Y/N)";
 		cin >> morebooking;
-	} while (morebooking == 'Y' || morebooking == 'y');
+	} while (morebooking == 'Y' || morebooking == 'y');  // Loop for new booking
 
 	return 0;
 }
